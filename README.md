@@ -16,7 +16,7 @@ The focus is on ensuring that:
 ## Files
 - **Weather-TestSuite.xlsx** → Includes a professional cover page and formatted test suite.  
 - **Weather-TestSuite.csv** → Lightweight version for quick preview and tool import.  
-- **Screenshots** → Cover page and test case table previews for recruiter visibility.  
+- **Screenshots** → Cover page and test case table previews for visibility.  
 
 ---
 
